@@ -65,6 +65,6 @@ Run the three reporting queries in `queries.sql` against PostgreSQL. They show p
 
 Add authentication and authorization, migrations, idempotency keys, pagination, structured logging, and concurrency-safe cancellation. Expand API tests to cover recipient ownership, missing IDs, status filtering, non-pending cancellation, and database outages. Add a small client for the transfer flow.
 
-## Submission note
+## Submission
 
-Candidate: Ashley C Badza (`ashleybadza13@gmail.com`). This folder is ready to commit and push to a public GitHub, GitLab, or Bitbucket repository. Email the public repository URL to `hr@wiremit.com` with the subject `GT Practical: Ashley C Badza`. The destination repository link is still needed before the submission can be sent.
+Candidate: Ashley C Badza (ashleybadza13@gmail.com). This public repository is ready to submit: <https://github.com/ashleybadza13/wiremit-gt-practical>. Email the repository URL to `hr@wiremit.com` with the subject `GT Practical: Ashley C Badza`.
